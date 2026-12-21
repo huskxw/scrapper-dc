@@ -1,4 +1,4 @@
-# BLX Discord Member Scraper
+#  Discord Member Scraper
 
 BLX is an interactive Node.js command-line application for finding Discord server members who match selected account criteria. It can filter members by:
 
