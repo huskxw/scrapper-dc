@@ -1,0 +1,26 @@
+{
+    "rpcClientId": "1486057495821811903",
+    "defaultToken": "",
+    "outputFileName": "continhas",
+    "webhookUrl": "",
+    "delay": 0.5,
+    "openDMs": false,
+    "badges": {
+        "DISCORD_EMPLOYEE": true,
+        "PARTNERED_SERVER_OWNER": true,
+        "HYPESQUAD_EVENTS": true,
+        "BUGHUNTER_LEVEL_1": true,
+        "EARLY_SUPPORTER": true,
+        "BUGHUNTER_LEVEL_2": true,
+        "EARLY_VERIFIED_BOT_DEVELOPER": true,
+        "DISCORD_CERTIFIED_MODERATOR": true
+    },
+    "guildIds": [
+        ""
+    ],
+    "scrapOnlineOnly": false,
+    "sendMethod": "webhook",
+    "scrapMultiple": false,
+    "scrapAll": false,
+    "panelColor": "\u001b[94m"
+}
